@@ -1,0 +1,6 @@
+torch>=2.3
+numpy<2
+scipy
+scikit-learn
+matplotlib
+e2cnn==0.2.3
