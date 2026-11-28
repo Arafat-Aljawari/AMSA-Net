@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "AMSA-Net: Adaptive Multiscale Attention Net for Hyperspectral Image Classification"
+authors:
+  - family-names: Al-Jawari
+    given-names: Arafat
+  - family-names: Fang
+    given-names: Li
+  - family-names: Saleh
+    given-names: Radhwan A. A.
+  - family-names: Shen
+    given-names: Huifang
+doi: 10.1109/JSTARS.2026.3694796
+repository-code: https://github.com/Arafat-Aljawari/AMSA-Net
